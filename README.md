@@ -1,16 +1,16 @@
-# React + Vite
+# Portfólio Pessoal — Ilan Mateus
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Portfólio desenvolvido em **React** e **Vite** para apresentar minha formação, habilidades e projetos na área de Análise de Negócios, Levantamento de Requisitos e Prototipação de Interfaces.
 
-Currently, two official plugins are available:
+## Formação
+- **Análise e Desenvolvimento de Sistemas** — Universidade Ceuma (cursando)
+- **Técnico em Informática** — IFMA (integrado ao ensino médio — concluído)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Projetos em Destaque
+- **Adequa LGPD — STC/MA:** Plataforma web para centralizar o inventário de dados, gestão de riscos (PDCA) e conformidade à LGPD.
+- **SGOC — Transágua:** Sistema de Gestão Operacional de Campo para centralizar ordens de serviço, contratos e acompanhamento em tempo real.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Como executar localmente
+```bash
+npm install
+npm run dev
