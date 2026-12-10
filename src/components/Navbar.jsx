@@ -1,15 +1,44 @@
+import { Link, useLocation, useNavigate } from "react-router-dom";
+
 export function Navbar({ onVoltarInicio }) {
+  const location = useLocation();
+  const navigate = useNavigate();
+
+  function irParaSecao(e, hash) {
+    onVoltarInicio();
+
+    if (location.pathname !== "/") {
+      e.preventDefault();
+      navigate("/");
+      setTimeout(() => {
+        const elemento = document.querySelector(hash);
+        if (elemento) {
+          elemento.scrollIntoView({ behavior: "smooth" });
+        }
+      }, 100);
+    }
+  }
+
   return (
     <header>
       <div className="container navbar">
-        <button className="logo" onClick={onVoltarInicio}>
+        <Link to="/" className="logo" onClick={onVoltarInicio}>
           Ilan<span>.</span>
-        </button>
+        </Link>
 
         <nav className="nav-links">
-          <a href="#inicio" onClick={onVoltarInicio}>Início</a>
-          <a href="#projetos" onClick={onVoltarInicio}>Projetos</a>
-          <a href="#habilidades" onClick={onVoltarInicio}>Habilidades</a>
+          <a href="#inicio" onClick={(e) => irParaSecao(e, "#inicio")}>
+            Início
+          </a>
+          <a href="#projetos" onClick={(e) => irParaSecao(e, "#projetos")}>
+            Projetos
+          </a>
+          <a href="#habilidades" onClick={(e) => irParaSecao(e, "#habilidades")}>
+            Habilidades
+          </a>
+          <Link to="/repositorios" onClick={onVoltarInicio}>
+            GitHub (API)
+          </Link>
         </nav>
       </div>
     </header>
